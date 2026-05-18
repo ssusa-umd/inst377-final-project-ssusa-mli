@@ -1,0 +1,248 @@
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    line-height: 1.5;
+}
+
+/* Navigation */
+.navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: steelblue;
+    padding: 10px 20px;
+    border-radius: 5px;
+    margin: 10px;
+}
+
+.navigation ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.navigation a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    transition: all 0.2s ease;
+}
+
+.navigation a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Main Section for the Home Page */
+.main-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 0 20px;
+}
+
+.content {
+    flex: 3;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.filters {
+    flex: 1;
+    background-color: #f4f4f4;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.filters h3 {
+    text-align: center;
+}
+
+.filters label {
+    display: block;
+    text-align: center;
+    margin-bottom: 6px;
+}
+
+.filters select {
+    display: block;
+    width: 100%;
+    max-width: 100px;
+    margin: 0 auto 12px auto;
+}
+
+.filters button {
+    display: block;
+    margin: 10px auto;
+}
+
+.filters img {
+    display: block;
+    margin: 0 auto;
+}
+
+.swiper {
+    width: 100%;
+    max-width: 900px;
+    padding: 20px 0;
+    margin: 20px auto;
+}
+
+.swiper-slide {
+    background: lightblue;
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+}
+
+.swiper-slide img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.swiper-slide h3 {
+    margin-top: 8px;
+    font-size: 0.95rem;
+}
+
+.swiper-slide p {
+    font-size: 0.85rem;
+    color: black;
+}
+
+/* Sections for the About Page */
+.section-one, .section-two, .section-three, .section-four {
+    text-align: center;
+}
+
+
+.section-five {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+/* FAQ Section for the Help Page */
+.faq-section {
+    text-align: center;
+}
+
+.faq-item {
+    margin-top: 20px;
+}
+
+.faq-item img {
+    margin-bottom: 30px;
+}
+/* Footer */
+.footer {
+    text-align: center;
+    background-color: steelblue;
+    padding: 4px 10px;
+    border-radius: 5px;
+    margin: 10px;
+}
+
+.artwork-results {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.art-card {
+    background-color: #f4f4f4;
+    padding: 15px;
+    border-radius: 10px;
+    width: 260px;
+    text-align: center;
+}
+
+.art-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.art-card button {
+    margin-top: 10px;
+    padding: 8px 12px;
+    border: none;
+    background-color: steelblue;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Search Bar */
+#searchInput {
+    padding: 10px;
+    width: 300px;
+    border-radius: 6px;
+    border: 1px solid lightgray;
+    margin-right: 10px;
+}
+
+.content button {
+    padding: 10px 14px;
+    border: none;
+    background-color: steelblue;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.content button:hover,
+.art-card button:hover {
+    background-color: #2f5d7a;
+}
+
+/* Favorites Page */
+.favorites-section {
+    text-align: center;
+    padding: 20px;
+}
+
+/* For different screens mostly smaller */
+@media (max-width: 768px) {
+
+    .main-section {
+        flex-direction: column;
+    }
+
+    .navigation {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .navigation ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 0;
+    }
+
+    .filters {
+        width: 100%;
+    }
+
+    #searchInput {
+        width: 90%;
+        margin-bottom: 10px;
+    }
+
+    .swiper {
+        max-width: 100%;
+    }
+}
+#favoritesContainer {
+    margin-bottom: 50px;
+}
+
+.art-card button {
+    margin-top: 10px;
+}
+.footer {
+    clear: both;
+}
